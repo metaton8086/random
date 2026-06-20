@@ -10,7 +10,7 @@ services:
         max-file: '3'
         max-size: 10m
     ports:
-      - '3005:3000'
+      - '3000:3000'
     restart: unless-stopped
     volumes:
       - /%path%/stalwart.js:/usr/src/app/src/stalwart.js:ro
